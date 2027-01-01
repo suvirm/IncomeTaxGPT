@@ -1,0 +1,7 @@
+streamlit
+langchain
+langchain-community
+cohere
+FAISS-gpu
+sentence-transformers
+langchain-openai
